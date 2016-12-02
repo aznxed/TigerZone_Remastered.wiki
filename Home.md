@@ -56,7 +56,11 @@ These unit tests are testing the core game logic that our AI depends on to make 
 To run individual tests, simply highlight the method and run it as a Junit test.
 
 ##Difficulties and Challenges
+One of the biggest difficulties is establishing a shared code. Even though GitHub and version control were used, not all members on the team were familiar with using it. This challenge was overcome by emailing code and integrating it in existing code. However, this solution is imperfect. With respect to GitHub's contributions analysis, it appears that some members added very little, if anything at all, which is usually not the case. For future improvement, we hope to further develop on our experience with Git. 
 
+Establishing a shared understanding of code was another difficulties. Teams were established: game, AI, and TCPProtocol teams. When it came time to consolidate code, it became difficult to understand how to each other team's code worked. This was issue was addressed towards the end of the project by implementing pair programming. Each member, worked with a member of another team to establish a shared understanding of each others code. 
+
+  
 
 
 
