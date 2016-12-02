@@ -1,7 +1,7 @@
 * [Team Members](https://github.com/aznxed/TigerZone_Remastered/wiki#team-members)
-* [Architecture and Design](https://github.com/aznxed/TigerZone_Remastered/wiki/Architecture-and-Design)
 * [How to Build the Client](https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-build-the-client)
 * [How to Run the Client](https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-the-client)
 * [Unit and Acceptance Tests](https://github.com/aznxed/TigerZone_Remastered/wiki#unit-and-acceptance-tests)
 * [How to Run Tests](https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-tests)
 * [Known Bugs and Issues](https://github.com/aznxed/TigerZone_Remastered/wiki#known-bugsissues)
+* [Architecture and Design](https://github.com/aznxed/TigerZone_Remastered/wiki/Architecture-and-Design)
