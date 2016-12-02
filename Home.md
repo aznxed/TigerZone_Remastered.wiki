@@ -25,6 +25,6 @@
 ##How to Run Tests
 
 
-##Known bugs/Issues
+##Known Bugs/Issues
 
 
