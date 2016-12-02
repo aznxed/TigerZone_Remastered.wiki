@@ -36,7 +36,17 @@ The following is a UML structure diagram that was developed prior to writing cod
 ##Unit and Acceptance Tests
 __"You could test all your business rules, all your presenters...without the application server, the web running, anything running, at 30,000 feet, while sipping a gin and tonic" - Robert C. Martin__
 
-For unit testing, we decided to use JUnit. JUnit is a unit testing framework for Java programming language. 
+For unit testing, we decided to use JUnit. JUnit is a unit testing framework for Java programming language. We decided to use Junit for unit testing. Our Junit test file can be found under src/Game/Junit.java. We have set up the tests so they run in alphabetical order. To run individual tests, simply highlight the method and run it as a Junit test.
+ 
+*TestA: tests that a tile is being placed on the board
+*TestB: tests tiles that are placed on a board can be retrieved
+*TestC: tests all tiles successfully placed on the board are being placed into the placedTiles list
+*TestD: tests that the isValid method is returning true for a valid move and false for an invalid move
+*TestE: tests that the getNeighbors method returns the correct number of neighbors for a tile
+*TestF: tests that the rotateTile method is properly rotating tiles
+*TestG: tests that the getValidOrients and getPossibleMoves methods are returning the correct number of valid orientations and possible moves for a tile respectively
+ 
+These unit tests are testing the core game logic that our AI depends on to make valid moves.  
 
 ##How to Run Tests
 
