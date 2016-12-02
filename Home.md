@@ -1,4 +1,4 @@
-<iframe src="https://drive.google.com/file/d/0BywKxQgrA-jPZThNLTBVUzFXYkU/preview" width="640" height="480"></iframe>
+![](http://i68.tinypic.com/2yyz9u9.jpg)
 #Welcome to the TigerZone_Remastered wiki!
 
 ##Team Members
