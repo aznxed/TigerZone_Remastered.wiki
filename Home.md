@@ -11,7 +11,7 @@
 * Skyler Burgoyne -> smburgoyne
 
 ##Architecture/Design
-###"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler
+__"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler__
 
 The entire application is written in Java. 
 
@@ -28,7 +28,7 @@ The TCP client
 //Spencer, do you mind?
 
 ##Unit and Acceptance Tests
-"You could test all your business rules, all your presenters...without the application server, the web running, anything running, at 30,000 feet, while sipping a gin and tonic" - Robert C. Martin 
+__"You could test all your business rules, all your presenters...without the application server, the web running, anything running, at 30,000 feet, while sipping a gin and tonic" - Robert C. Martin__
 
 
 ##How to Run Tests
