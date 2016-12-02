@@ -12,12 +12,19 @@
 
 ##Architecture/Design
 
+
 ##How to Build the client
+//Spencer, do you mind?
 
 ##How to Run the Client
+//Spencer, do you mind?
 
 ##Unit and Acceptance Tests
 
+
 ##How to Run Tests
 
-##Known bugs/issues
+
+##Known bugs/Issues
+
+
