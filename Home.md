@@ -30,6 +30,7 @@ The TCP client
 ##Unit and Acceptance Tests
 __"You could test all your business rules, all your presenters...without the application server, the web running, anything running, at 30,000 feet, while sipping a gin and tonic" - Robert C. Martin__
 
+For unit testing, we decided to use JUnit. JUnit is a unit testing framework for Java programming language. 
 
 ##How to Run Tests
 
