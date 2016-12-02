@@ -1,3 +1,5 @@
+__"Agile is not what you do. It's how you do it" - Dave Thomas__
+
 ## User Stories
 * As a player, I want to play against an AI 
 * As a player, I want to place a tile with/without a rotation on the board so that I can make a move.  
