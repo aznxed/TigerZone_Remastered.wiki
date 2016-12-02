@@ -13,6 +13,13 @@ __(FirstName LastName -> GitHub Username)__
 ##Architecture/Design
 __"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler__
 
+###UML Activity Diagram
+The following is a UML activity diagram that was developed prior to writing code.
+![](http://i66.tinypic.com/v3dk3s.png) 
+
+###UML Structural Diagram
+The following is a UML structure diagram that was developed prior to writing code.
+![](http://i63.tinypic.com/34qv11v.png)
 The entire application is written in Java. 
 
 The game was built using behavior-driven design principles. Functions and methods were written with ubiquitous language. For example, Deck.getTop() gets the top tile in the deck. Deck.isEmpty() checks if the deck is empty. Variables are assigned as they would be while playing an actual game. For example, while holding a tile, it does not have a coordinate or rotation, we can only see what's on the tile. Only when we place the tile on the board, does the coordinate and rotation become significant.
@@ -21,11 +28,7 @@ The UI was developed in it's own class and is independent of the game. According
 
 The TCP client
 
-The following is a UML activity diagram that was developed prior to writing code.
-![](http://i66.tinypic.com/v3dk3s.png) 
 
-The following is a UML structure diagram that was developed prior to writing code.
-![](http://i63.tinypic.com/34qv11v.png)
 
 ##How to Build the client
 //Spencer, do you mind?
@@ -36,7 +39,7 @@ The following is a UML structure diagram that was developed prior to writing cod
 ##Unit and Acceptance Tests
 __"You could test all your business rules, all your presenters...without the application server, the web running, anything running, at 30,000 feet, while sipping a gin and tonic" - Robert C. Martin__
 
-For unit testing, we decided to use JUnit. JUnit is a unit testing framework for Java programming language. We decided to use Junit for unit testing. Our Junit test file can be found under src/Game/Junit.java. We have set up the tests so they run in alphabetical order. To run individual tests, simply highlight the method and run it as a Junit test.
+For unit testing, we decided to use JUnit. JUnit is a unit testing framework for Java programming language. Our Junit test file can be found under src/Game/Junit.java. We have set up the tests so they run in alphabetical order. 
  
 * TestA: tests that a tile is being placed on the board
 * TestB: tests tiles that are placed on a board can be retrieved
@@ -49,7 +52,7 @@ For unit testing, we decided to use JUnit. JUnit is a unit testing framework for
 These unit tests are testing the core game logic that our AI depends on to make valid moves.  
 
 ##How to Run Tests
-
+To run individual tests, simply highlight the method and run it as a Junit test.
 
 ##Known Bugs/Issues
 
