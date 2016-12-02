@@ -21,6 +21,11 @@ The UI was developed in it's own class and is independent of the game. According
 
 The TCP client
 
+The following is an UML activity diagram that was developed prior to writing code.
+![](http://i66.tinypic.com/v3dk3s.png) 
+
+The following is 
+
 ##How to Build the client
 //Spencer, do you mind?
 
