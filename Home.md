@@ -18,7 +18,8 @@ __(FirstName LastName -> GitHub Username)__
 *Make sure that you have Java installed and environmental variables set up
 
 ##How to Run the Client
-1. java -classpath . Game.tcpClient [IP ADDRESS] [PORT] [TOURNAMENT PASSWORD] [USERNAME] [PASSWORD]
+1. Navigate to the src folder using command prompt or terminal
+2. Execute java -classpath . Game.tcpClient [IP ADDRESS] [PORT] [TOURNAMENT PASSWORD] [USERNAME] [PASSWORD]
 
 __ex. java -classpath . Game.tcpClient 10.136.73.30 4444 TIGERZONE TEAMO IAMO__
 
