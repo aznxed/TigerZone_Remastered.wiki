@@ -11,7 +11,7 @@
 * Skyler Burgoyne -> smburgoyne
 
 ##Architecture/Design
-"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler
+###"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler
 
 The entire application is written in Java. 
 
