@@ -1,7 +1,8 @@
 #Welcome to the TigerZone_Remastered wiki!
 
 ##Team Members
-* Edward Wu 
+(FirstName LastName -> GitHub Username)
+* Edward Wu -> aznxed
 * Luc Olsthoorn
 * Spencer Hartwick
 * Ryan Burroughs
