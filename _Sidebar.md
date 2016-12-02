@@ -5,3 +5,4 @@
 * [How to Run Tests](https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-tests)
 * [Known Bugs and Issues](https://github.com/aznxed/TigerZone_Remastered/wiki#known-bugsissues)
 * [Architecture and Design](https://github.com/aznxed/TigerZone_Remastered/wiki/Architecture-and-Design)
+* [Process] (https://github.com/aznxed/TigerZone_Remastered/wiki/Process)
