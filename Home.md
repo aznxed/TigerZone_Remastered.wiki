@@ -51,7 +51,7 @@ In command line/terminal:
  * If all the tests pass you will get true
 
 ###Acceptance Testing
-
+Testing was done using the a student's server at the University of Florida's CISE department and was tested against other AI's to ensure valid moves. 
 
 ##How to Run Tests
 To run individual tests, simply highlight the method and run it as a Junit test.
