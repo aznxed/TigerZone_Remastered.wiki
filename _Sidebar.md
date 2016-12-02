@@ -1,8 +1,7 @@
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
-<https://github.com/aznxed/TigerZone_Remastered/wiki#team-members>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#architecturedesign>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-build-the-client>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-the-client>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#unit-and-acceptance-tests>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-tests>
-<https://github.com/aznxed/TigerZone_Remastered/wiki#known-bugsissues>
+(https://github.com/aznxed/TigerZone_Remastered/wiki#team-members "Team Members")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#architecturedesign "Architecture and Design")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-build-the-client "How to Build the Client")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-the-client "How to Run the Client")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#unit-and-acceptance-tests "Unit and Acceptance Tests")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#how-to-run-tests "How to Run Tests")
+(https://github.com/aznxed/TigerZone_Remastered/wiki#known-bugsissues "Known Bugs and Issues")
