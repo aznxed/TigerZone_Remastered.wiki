@@ -4,11 +4,11 @@
 ##Team Members
 (FirstName LastName -> GitHub Username)
 * Edward Wu -> aznxed
-* Luc Olsthoorn
-* Spencer Hartwick
-* Ryan Burroughs
-* Marisa Fernandez
-* Skyler Burgoyne
+* Luc Olsthoorn -> Luc-Olsthoorn
+* Spencer Hartwick -> SHartwick
+* Ryan Burroughs -> rburrou
+* Marisa Fernandez -> marisagfernandez
+* Skyler Burgoyne -> smburgoyne
 
 ##Architecture/Design
 
