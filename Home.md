@@ -55,6 +55,6 @@ These unit tests are testing the core game logic that our AI depends on to make 
 ##How to Run Tests
 To run individual tests, simply highlight the method and run it as a Junit test.
 
-##Known Bugs/Issues
+
 
 
