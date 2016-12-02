@@ -4,11 +4,11 @@
 ##Team Members
 __(FirstName LastName -> GitHub Username)__
 * Edward Wu -> aznxed
-* Luc Olsthoorn -> Luc-Olsthoorn
 * Spencer Hartwick -> SHartwick
 * Ryan Burroughs -> rburrou
 * Marisa Fernandez -> marisagfernandez
 * Skyler Burgoyne -> smburgoyne
+* Luc Olsthoorn -> Luc-Olsthoorn
 
 ##Architecture/Design
 __"...architecture is the decisions that you wish you could get right early in a project" - Martin Fowler__
