@@ -56,7 +56,11 @@ In command line/terminal:
  * Go to the downloaded project directory
  * To compile enter: javac Board.java Junit.java JunitRunner.java 
  * To run enter: java JunitRunner 
- * If all the tests pass you will get true
+ * If all the tests pass you will get true 
+
+Ex.
+
+![](http://i64.tinypic.com/359yfif.png)
 
 ###Acceptance Testing
 Testing was done using the a student's server at the University of Florida's CISE department and was tested against other AI's to ensure valid moves. 
