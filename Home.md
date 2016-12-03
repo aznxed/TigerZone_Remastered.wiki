@@ -11,6 +11,14 @@ __(FirstName LastName -> GitHub Username)__
 * Luc Olsthoorn -> Luc-Olsthoorn
 
 ##How to Build the client
+We recommend using Eclipse, which can be found at [https://eclipse.org/downloads/]. This project can be opened in eclipse by clicking "Open Project from File System"
+
+![](http://i64.tinypic.com/25koqrk.png)
+
+![](http://i68.tinypic.com/sxkemo.png)
+
+Using command prompt:
+
 1. Download the ZIP from the repository and unzip it
 2. Open up a command prompt or terminal and change directory into the folder
 3. Execute __javac -cp "junit.jar" .\src\Game\*.java .\src\testing\*.java__
@@ -52,9 +60,6 @@ In command line/terminal:
 
 ###Acceptance Testing
 Testing was done using the a student's server at the University of Florida's CISE department and was tested against other AI's to ensure valid moves. 
-
-##How to Run Tests
-To run individual tests, simply highlight the method and run it as a Junit test.
 
 ##Difficulties and Challenges
 __Shared Code__
